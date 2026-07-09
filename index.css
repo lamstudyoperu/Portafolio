@@ -488,13 +488,66 @@ dialog::backdrop {
     nav.active { display: flex; }
     nav a { margin: 15px 0; }
     
-    .hero { padding-top: 100px; text-align: center; justify-content: center;}
+    .hero {
+        min-height: 90svh;
+        padding: 110px 5% 60px;
+        text-align: left;
+        justify-content: flex-start;
+        align-items: flex-end;
+    }
     .hero h1 { font-size: 2.2rem; }
     .hero h1 em { font-size: 2.5rem; }
 
-    .text-side h2 { font-size: 2rem; }
-    .slide-subtitle { font-size: 1.2rem; }
-    .slide-content-wrapper { padding: 0 5%; }
+    .slide-content-wrapper {
+        padding: 0 5%;
+        width: 100%;
+    }
+
+    .text-side {
+        max-width: 100%;
+        width: 100%;
+        text-align: center;
+    }
+
+    .text-side h2 {
+        font-size: clamp(1.8rem, 5vw, 2.4rem);
+        line-height: 1.05;
+        margin-bottom: 12px;
+    }
+
+    .slide-subtitle {
+        font-size: 1rem;
+        margin-bottom: 14px;
+    }
+
+    .subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 24px;
+        -webkit-text-stroke: 0.5px var(--text-light);
+    }
+
+    .slide-desc {
+        font-size: 0.95rem;
+    }
+
+    .hashtag {
+        position: relative;
+        top: 0;
+        right: 0;
+        margin-bottom: 12px;
+        font-size: 0.95rem;
+        display: block;
+    }
+
+    .btn-primary {
+        padding: 10px 18px;
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+
+    .slider-arrow {
+        font-size: 2rem;
+    }
     
     .philosophy {
         display: grid;
@@ -524,5 +577,33 @@ dialog::backdrop {
     
     .cta-section { flex-direction: column; text-align: center; }
     .contacto { flex-direction: column; text-align: center; }
-    .footer-grid { grid-template-columns: 1fr 1fr; text-align: center; }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        min-height: 85svh;
+        padding: 100px 4% 40px;
+    }
+
+    .text-side h2 {
+        font-size: 1.6rem;
+    }
+
+    .slide-subtitle {
+        font-size: 0.95rem;
+    }
+
+    .subtitle {
+        font-size: 0.9rem;
+    }
+
+    .btn-primary {
+        width: 100%;
+        text-align: center;
+        padding: 11px 16px;
+    }
+
+    .slider-arrow {
+        font-size: 1.6rem;
+    }
 }

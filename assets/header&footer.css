@@ -458,4 +458,57 @@ footer {
 @media (max-width: 768px) {
     .cta-section { flex-direction: column; text-align: center; }
     .contacto { flex-direction: column; text-align: center; }
+
+    footer {
+        padding-bottom: 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+
+    .footer-col h4 {
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+
+    .footer-col a, .footer-col p {
+        font-size: 0.95rem;
+        margin-bottom: 8px;
+    }
+
+    .brand-col .logo img {
+        width: 70px;
+    }
+
+    .copyright {
+        font-size: 0.95rem;
+        padding: 16px 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contacto {
+        padding: 35px 5%;
+    }
+
+    .cta-text h2 {
+        font-size: 1.7rem;
+    }
+
+    .cta-text p {
+        font-size: 0.95rem;
+    }
+
+    .btn-whatsapp {
+        width: 100%;
+        justify-content: center;
+        font-size: 1rem;
+    }
+
+    .footer-col a, .footer-col p {
+        font-size: 0.9rem;
+    }
 }
